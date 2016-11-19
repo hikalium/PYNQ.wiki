@@ -1,7 +1,7 @@
 ## はじめてのFPGA
 - PYNQ-Z1 
 
-## プロジェクト作成
+### プロジェクト作成
 - http://yuki-sato.com/wordpress/2014/12/30/zynq4/
  - https://reference.digilentinc.com/reference/programmable-logic/pynq-z1/start
   - 下記二つをダウンロード
@@ -11,7 +11,7 @@
 - http://yuki-sato.com/wordpress/2014/12/31/zynq6/
 - Presets->Apply configuration -> .tcl
 
-### 手順
+### Bitstreamをつくるまで
 - Verilog書く
 - Pin assign
  - RTLAnalysis -> Elaborated Design
@@ -20,6 +20,12 @@
 - Run Synthesis
 - Run Implementation
 - Generate Bitstream
+
+### 書き出し&読み込ませる
+- `.bit`ファイルと`.tcl`ファイルが必要。
+ - File -> Export -> Export Bitstream file...
+  - たとえば`test.bit`として書き出し
+ - 
 
 ### 参考URL
 - http://www.pynq.io/
