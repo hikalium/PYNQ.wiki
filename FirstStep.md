@@ -4,6 +4,8 @@
 - Verilog書く
 - Pin assign
  - RTLAnalysis -> Elaborated Design
+ - LVCMOSx.xとかいうのは電圧なので、そのポートに合わせたものにすればよい？
+  - たとえばスイッチやLEDならLVCMOS33
 - Run Synthesis
 - Run Implementation
 - Generate Bitstream
@@ -16,4 +18,3 @@
 - http://yuki-sato.com/wordpress/2014/12/31/zynq6/
 - https://reference.digilentinc.com/reference/programmable-logic/pynq-z1/reference-manual#basic_io
  - スイッチ・LEDのIOピン配置が書かれている。
-- 
