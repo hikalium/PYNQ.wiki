@@ -28,6 +28,22 @@
  - Open Block Design -> Export -> Export Block Design
   - たとえば`test.tcl`として書き出し
 
+- PYNQに配置
+ - smb://192.168.2.99/xilinx
+  - `pynq/bitstream/`に`test.bit`と`test.tcl`を書き出し
+- PYNQでFPGAに読み込ませる
+  - http://192.168.2.99:9090
+   - 適当なnotebookを作成して以下を実行
+````
+from pynq import Overlay
+
+Overlay("test.bit").download()
+````
+
+### 問題点
+- `Overlay("test.bit").download()`するとjupyter notebookやsmbが応答しなくなる。
+ - でもFPGA部分は動作している
+ - どうすればいいんだろう
 
 ### 参考URL
 - http://www.pynq.io/
