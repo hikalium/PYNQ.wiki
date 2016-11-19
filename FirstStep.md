@@ -25,7 +25,9 @@
 - `.bit`ファイルと`.tcl`ファイルが必要。
  - File -> Export -> Export Bitstream file...
   - たとえば`test.bit`として書き出し
- - 
+ - Open Block Design -> Export -> Export Block Design
+  - たとえば`test.tcl`として書き出し
+
 
 ### 参考URL
 - http://www.pynq.io/
