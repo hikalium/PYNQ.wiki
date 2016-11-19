@@ -7,6 +7,7 @@
   - 下記二つをダウンロード
   - Master XDC
   - Zynq Presets
+ - チップは`XC7Z020-1CLG400C`
 - http://yuki-sato.com/wordpress/2014/12/31/zynq6/
 - Presets->Apply configuration -> .tcl
 
