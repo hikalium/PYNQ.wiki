@@ -1,1 +1,19 @@
 ## はじめてのFPGA
+
+### 手順
+- Verilog書く
+- Pin assign
+ - RTLAnalysis -> Elaborated Design
+- Run Synthesis
+- Run Implementation
+- Generate Bitstream
+
+### 参考URL
+- http://www.pynq.io/
+- http://pynq.readthedocs.io/en/latest/
+- http://192.168.2.99:9090
+- http://yuki-sato.com/wordpress/2014/12/30/zynq4/
+- http://yuki-sato.com/wordpress/2014/12/31/zynq6/
+- https://reference.digilentinc.com/reference/programmable-logic/pynq-z1/reference-manual#basic_io
+ - スイッチ・LEDのIOピン配置が書かれている。
+- 
