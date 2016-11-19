@@ -1,4 +1,10 @@
 ## はじめてのFPGA
+- PYNQ-Z1 
+## プロジェクト作成
+- https://reference.digilentinc.com/reference/programmable-logic/pynq-z1/start
+ - 下記二つをダウンロード
+ - Master XDC
+ - Zynq Presets
 
 ### 手順
 - Verilog書く
