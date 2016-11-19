@@ -1,10 +1,14 @@
 ## はじめてのFPGA
 - PYNQ-Z1 
+
 ## プロジェクト作成
-- https://reference.digilentinc.com/reference/programmable-logic/pynq-z1/start
- - 下記二つをダウンロード
- - Master XDC
- - Zynq Presets
+- http://yuki-sato.com/wordpress/2014/12/30/zynq4/
+ - https://reference.digilentinc.com/reference/programmable-logic/pynq-z1/start
+  - 下記二つをダウンロード
+  - Master XDC
+  - Zynq Presets
+- http://yuki-sato.com/wordpress/2014/12/31/zynq6/
+- Presets->Apply configuration -> .tcl
 
 ### 手順
 - Verilog書く
